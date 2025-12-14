@@ -1,0 +1,74 @@
+/* =============================
+   Botón base
+   ============================= */
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* =============================
+   Botón primario
+   ============================= */
+.button-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+/* =============================
+   Hover en botón primario
+   ============================= */
+.button-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* =============================
+   Botón secundario
+   ============================= */
+.button-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* =============================
+   Hover en botón secundario
+   ============================= */
+.button-secondary:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+/* =============================
+   Botón deshabilitado
+   ============================= */
+.button-disabled {
+  background-color: #e0e0e0;
+  color: #a0a0a0;
+  cursor: not-allowed;
+}
+
+/* =============================
+   Hover en botón deshabilitado (sin efecto)
+   ============================= */
+.button-disabled:hover {
+  background-color: #e0e0e0;
+  transform: none;
+}
+
+/* =============================
+   Responsividad para botones
+   ============================= */
+@media (max-width: 600px) {
+  .button {
+    width: 100%;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,69 @@
+<!-- Página de ejemplo para el componente Form -->
+<html>
+  <head>
+    <!-- Enlace a los estilos específicos del componente Form -->
+    <link rel="stylesheet" href="/src/components/Form.css">
+  </head>
+  <body>
+    <!-- Título de la sección de ejemplo -->
+    <h2>Ejemplo de uso</h2>
+    <!-- Ejemplo de código HTML para usar el componente Form -->
+    <pre><code>&lt;form&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="name"&gt;Nombre:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" required&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="email"&gt;Correo electrónico:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="message"&gt;Mensaje:&lt;/label&gt;
+    &lt;textarea id="message" name="message" rows="4" required&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label for="options"&gt;Elige una opción:&lt;/label&gt;
+    &lt;select id="options" name="options"&gt;
+      &lt;option value="option1"&gt;Opción 1&lt;/option&gt;
+      &lt;option value="option2"&gt;Opción 2&lt;/option&gt;
+      &lt;option value="option3"&gt;Opción 3&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+  &lt;div class="form-group"&gt;
+    &lt;label&gt;
+      &lt;input type="checkbox" name="subscribe" value="yes"&gt; Suscribirse al boletín
+    &lt;/label&gt;
+  &lt;/div&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    <!-- Vista previa del componente Form funcionando -->
+    <form>
+      <div class="form-group">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="options">Elige una opción:</label>
+        <select id="options" name="options">
+          <option value="option1">Opción 1</option>
+          <option value="option2">Opción 2</option>
+          <option value="option3">Opción 3</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>
+          <input type="checkbox" name="subscribe" value="yes"> Suscribirse al boletín
+        </label>
+      </div>
+      <button type="submit">Enviar</button>
+    </form>
+  </body>
+</html>

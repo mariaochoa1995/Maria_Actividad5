@@ -1,0 +1,99 @@
+<!-- Página principal de la librería de componentes UI -->
+<html>
+  <head>
+    <!-- Título y hoja de estilos principal -->
+    <title>Librería de Componentes UI</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+    <!-- Estilos específicos para la portada -->
+    <style>
+      /* Hero principal */
+      .hero {
+        background: linear-gradient(120deg, #2563eb 60%, #22c55e 100%);
+        color: #fff;
+        padding: 48px 0 32px 0;
+        text-align: center;
+        border-radius: 0 0 32px 32px;
+        box-shadow: 0 8px 32px rgba(30,41,59,0.10);
+        margin-bottom: 32px;
+      }
+      /* Lista de componentes */
+      .components-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      /* Tarjeta de cada componente */
+      .component-card {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 2px 12px rgba(30,41,59,0.10);
+        padding: 32px 28px;
+        min-width: 220px;
+        max-width: 260px;
+        text-align: center;
+        transition: box-shadow 0.2s, transform 0.2s;
+        border: 1.5px solid #e0e7ef;
+      }
+      .component-card:hover {
+        box-shadow: 0 8px 32px rgba(30,41,59,0.18);
+        transform: translateY(-4px) scale(1.03);
+      }
+      .component-card a {
+        color: #2563eb;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1em;
+        letter-spacing: 0.01em;
+      }
+      /* Enlaces rápidos */
+      .quick-links {
+        display: flex;
+        justify-content: center;
+        gap: 24px;
+        margin: 32px 0 0 0;
+      }
+      .quick-links a {
+        background: #2563eb;
+        color: #fff;
+        padding: 12px 28px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        box-shadow: 0 2px 8px rgba(30,41,59,0.08);
+        transition: background 0.2s, box-shadow 0.2s;
+      }
+      .quick-links a:hover {
+        background: #1e40af;
+        box-shadow: 0 8px 32px rgba(30,41,59,0.18);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Sección principal de bienvenida -->
+    <div class="hero">
+      <h1 style="font-size:2.6em; margin-bottom:0.3em;">Librería de Componentes UI</h1>
+      <p style="font-size:1.25em; max-width:600px; margin:0 auto;">Colección de componentes UI reutilizables, modernos y responsivos, diseñados con técnicas avanzadas de CSS.</p>
+    </div>
+    <!-- Listado de componentes -->
+    <main class="container">
+      <h2 style="text-align:center; margin-bottom:1.5em;">Componentes disponibles</h2>
+      <ul class="components-list">
+        <li class="component-card"><a href="components/Button.html">Button</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Botones personalizables</div></li>
+        <li class="component-card"><a href="components/Card.html">Card</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Tarjetas informativas</div></li>
+        <li class="component-card"><a href="components/Form.html">Form</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Formularios estilizados</div></li>
+        <li class="component-card"><a href="components/Navbar.html">Navbar</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Barra de navegación</div></li>
+        <li class="component-card"><a href="components/Modal.html">Modal</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Ventanas modales</div></li>
+        <li class="component-card"><a href="components/Tooltip.html">Tooltip</a><div style="margin-top:12px;color:#888;font-size:0.98em;">Mensajes emergentes</div></li>
+      </ul>
+      <!-- Enlaces rápidos a demo y documentación -->
+      <div class="quick-links">
+        <a href="../demo/demo.html">Ver demo</a>
+        <a href="../docs/documentation.md">Ver documentación</a>
+      </div>
+    </main>
+  </body>
+</html>

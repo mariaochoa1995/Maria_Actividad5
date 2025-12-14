@@ -1,0 +1,101 @@
+<!-- Estudiante:
+     Maria Mercedes Ochoa Madroñero  
+-->
+<html>
+  <head>
+    <!-- Título de la pestaña -->
+    <title>Demo de la Librería de Componentes UI</title>
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="../src/styles/main.css">
+    <!-- Estilos específicos para la demo -->
+    <style>
+      /* Barra de navegación superior de la demo */
+      .demo-navbar {
+        background: linear-gradient(90deg, #2563eb 70%, #22c55e 100%);
+        color: #fff;
+        padding: 24px 0 12px 0;
+        text-align: center;
+        border-radius: 0 0 24px 24px;
+        box-shadow: 0 8px 32px rgba(30,41,59,0.10);
+        margin-bottom: 32px;
+      }
+      /* Menú de navegación horizontal */
+      .demo-navbar nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 32px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      /* Enlaces del menú */
+      .demo-navbar nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1em;
+        transition: color 0.2s;
+      }
+      /* Efecto hover en los enlaces del menú */
+      .demo-navbar nav ul li a:hover {
+        color: #e0e7ff;
+      }
+      /* Sección principal de la demo */
+      .demo-section {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 2px 12px rgba(30,41,59,0.10);
+        padding: 32px 28px;
+        margin: 32px auto;
+        max-width: 800px;
+      }
+      /* Título de cada sección */
+      .demo-section h2 {
+        color: #2563eb;
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Barra de navegación principal -->
+    <header class="demo-navbar">
+      <!-- Título principal -->
+      <h1 style="font-size:2.2em; margin-bottom:0.2em;">Demo de la Librería de Componentes UI</h1>
+      <!-- Menú de navegación -->
+      <nav>
+        <ul>
+          <!-- Enlaces a cada componente -->
+          <li><a href="#buttons">Button</a></li>
+          <li><a href="#cards">Card</a></li>
+          <li><a href="#forms">Form</a></li>
+          <li><a href="#navbar">Navbar</a></li>
+          <li><a href="#modal">Modal</a></li>
+          <li><a href="#tooltip">Tooltip</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contenido principal de la demo -->
+    <main style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:60vh;">
+      <!-- Sección de bienvenida y navegación a componentes -->
+      <div class="demo-section" style="text-align:center;max-width:500px;">
+        <!-- Mensaje de bienvenida -->
+        <h2 style="color:#2563eb;">Bienvenido a la demo</h2>
+        <p style="font-size:1.15em;">Esta página es una demo de navegación. Selecciona un componente para ver su ejemplo y documentación.</p>
+        <!-- Botones para acceder a cada componente -->
+        <ul style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;list-style:none;padding:0;margin:32px 0 0 0;">
+          <li><a class="btn btn-primary" href="../src/components/Button.html">Button</a></li>
+          <li><a class="btn btn-primary" href="../src/components/Card.html">Card</a></li>
+          <li><a class="btn btn-primary" href="../src/components/Form.html">Form</a></li>
+          <li><a class="btn btn-primary" href="../src/components/Navbar.html">Navbar</a></li>
+          <li><a class="btn btn-primary" href="../src/components/Modal.html">Modal</a></li>
+          <li><a class="btn btn-primary" href="../src/components/Tooltip.html">Tooltip</a></li>
+        </ul>
+      </div>
+    </main>
+    <!-- Pie de página -->
+    <footer style="text-align:center;margin-top:48px;color:#888;">
+      <p>&copy; 2025 Librería de Componentes UI</p>
+    </footer>
+  </body>
+</html>

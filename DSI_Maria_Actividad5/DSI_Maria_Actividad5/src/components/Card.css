@@ -1,0 +1,55 @@
+/* =============================
+   Contenedor de la tarjeta
+   ============================= */
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =============================
+   Efecto hover en la tarjeta
+   ============================= */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================
+   Título de la tarjeta
+   ============================= */
+.card-title {
+  font-size: 1.5em;
+  margin-bottom: 8px;
+}
+
+/* =============================
+   Contenido de la tarjeta
+   ============================= */
+.card-content {
+  flex-grow: 1;
+}
+
+/* =============================
+   Pie de la tarjeta
+   ============================= */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+/* =============================
+   Responsividad para tarjetas
+   ============================= */
+@media (max-width: 600px) {
+  .card {
+    max-width: 100%;
+  }
+}

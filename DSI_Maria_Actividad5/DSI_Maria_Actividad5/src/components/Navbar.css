@@ -1,0 +1,64 @@
+/* =============================
+   Barra de navegación principal
+   ============================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: white;
+}
+
+/* =============================
+   Enlaces de la barra de navegación
+   ============================= */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s ease;
+}
+
+/* =============================
+   Efecto hover en enlaces
+   ============================= */
+.navbar a:hover {
+  background-color: #575757;
+}
+
+/* =============================
+   Logo de la barra de navegación
+   ============================= */
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* =============================
+   Menú de navegación
+   ============================= */
+.navbar .menu {
+  display: flex;
+  gap: 1rem;
+}
+
+/* =============================
+   Responsividad para pantallas pequeñas
+   ============================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar .menu {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navbar .menu a {
+    width: 100%;
+    text-align: left;
+  }
+}
